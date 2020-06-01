@@ -10,6 +10,7 @@ Jalankan program Kerjainapa(jar/exe).
 Beberapa Coding yang berhubungan Materi
 
 1. Validasi apakah textfield kosong atau tidak
+
 signUpButton.disableProperty().bind(new BooleanBinding() {
             {
                 super.bind(nimField.textProperty(),
@@ -25,7 +26,11 @@ signUpButton.disableProperty().bind(new BooleanBinding() {
                         Validation.textIsEmpty(gradeField));
             }
         });
+
 Nilai kembalian yang benar adalah jika semua textField terisi yang artinya pengecekan validasi akan menghasilkan false, sehingga semua nilai yang benar jika dan hanya jika validasinya menghasilkan nilai false, false, false, false.
+
+2. Pendaftaran new user
+
 //coding create user is here
 timer = new Timeline(new KeyFrame(Duration.seconds(1), e -> {
                 timeSeconds--;
@@ -52,7 +57,7 @@ public void onDataChange(DataSnapshot dataSnapshot) {
                 }
                 timeSeconds = 100;
 }
-2. Pendaftaran new user
+
 Ada tiga variabel.
 A = Pendaftaran berhasil.
 B = Terkoneksi sebelum batas waktu habis.
